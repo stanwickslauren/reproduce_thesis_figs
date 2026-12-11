@@ -1,0 +1,25 @@
+# Environment for pipeline/05a-05b and figures/fig1_8 notebooks 1 to 3 (song segmentation, BioSound, UMAP).
+# For exact versions, export the server environment that ran the BioSound notebook:
+#   conda env export -n <that env> --no-builds > environment_behavior.yml
+name: heliox_behavior
+channels:
+  - conda-forge
+dependencies:
+  - python=3.9
+  - numpy
+  - scipy
+  - pandas
+  - matplotlib
+  - seaborn
+  - statsmodels
+  - scikit-learn>=1.3
+  - umap-learn
+  - joblib
+  - jupyterlab
+  - ipykernel
+  - pip
+  - pip:
+      - soundsig
+      - vocalseg
+      - hdbscan
+      # avgn: install from https://github.com/timsainb/avgn_paper (pip install -e .)

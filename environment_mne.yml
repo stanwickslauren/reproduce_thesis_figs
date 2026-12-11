@@ -1,0 +1,19 @@
+# Environment for the pipeline and the MNE figures (the lab-server environment is called MNE_tf2).
+# Only python 3.9 and scipy 1.6.2 are pinned from that environment; for exact versions, run on the server
+#   conda env export -n MNE_tf2 --no-builds > environment_mne.yml
+# oe_acute (MNE2) and pyMNE are not on PyPI: see MNE_CODE_DIR in config.py.
+name: heliox_mne
+channels:
+  - conda-forge
+dependencies:
+  - python=3.9
+  - scipy=1.6.2
+  - numpy
+  - pandas
+  - matplotlib
+  - seaborn
+  - statsmodels
+  - scikit-learn>=1.0
+  - joblib
+  - jupyterlab
+  - ipykernel
